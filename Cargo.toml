@@ -1,0 +1,12 @@
+[package]
+name = "wifi"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+reqwest = { version = "0.13.3", features = ["blocking", "form", "rustls"] }
+scraper = "0.26.0"
+tray-icon = "0.23.1"
+url = "2.5.8"
+windows = { version = "0.62.2", features = ["Win32_Security_Credentials", "Win32_Foundation", "Win32_System_Com", "Win32_UI_Shell", "Win32_System_Registry", "Win32_UI_Shell_PropertiesSystem", "Win32_UI_WindowsAndMessaging"] }
+winit = "0.30.13"
